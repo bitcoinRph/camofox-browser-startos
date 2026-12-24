@@ -17,6 +17,7 @@ function runtime(browser = {}) {
   const stubs = stubsFor({
     'startos/sdk.ts': { sdk: {
       setupMain: (fn) => fn,
+      volumes: { main: {} },
       SubContainer: { of() {} },
       Mounts: { of: () => ({ mountVolume() {} }) },
       Daemons: { of: () => chain },

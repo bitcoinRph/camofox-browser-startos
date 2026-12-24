@@ -27,6 +27,10 @@ docker buildx imagetools inspect ghcr.io/jo-inc/camofox-browser:<tag>
 
 Copy the top-level `Digest` line. The `Manifests` list below it must show `linux/amd64` and `linux/arm64`. If the tag lacks one of them, do not bump. The manifest builds both architectures.
 
+## Wrapper 1.18.1:4 SDK update
+
+Revision `1.18.1:4` builds the package with `@start9labs/start-sdk` 5.0.1 (from 3.1.1). It needs StartOS 0.4.3 or later. The Docker tag and digest remain unchanged. Preserve `startos/versions/v1_18_1_3.ts` with the older version files. The upgrade and downgrade between `1.18.1:3` and `1.18.1:4` write no data.
+
 ## Wrapper 1.18.1:3 consolidation preparation
 
 Read `PATCHES.md` before any image change. Revision `1.18.1:3` is a wrapper-only repository-consolidation release. The Docker tag and digest remain unchanged. Additional browser-source changes now present in this repository are not yet in that runtime image.
