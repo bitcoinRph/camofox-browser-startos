@@ -157,7 +157,7 @@ Order to respect: turn on Interactive Login before an agent opens the tabs that 
 
 ## Actions
 
-All seven actions are user-facing. The package has no hidden action. The OS shows the name, description, and warning of each action. This section gives what they do not show.
+All seven actions are user-facing. StartOS hides either Enable Interactive Login or Disable Interactive Login, because only one applies at a time. The OS shows the name, description, and warning of each action. This section gives what they do not show.
 
 ### Connection Info
 
