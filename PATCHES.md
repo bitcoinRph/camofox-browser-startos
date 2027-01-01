@@ -46,6 +46,8 @@ Each record must state ownership, affected files, reason, tests, upstream dispos
 
 The `1.18.1:3` package keeps `ghcr.io/bitcoinrph/camofox-browser:1.18.1-startos.1` pinned at index digest `sha256:e545da36937765eaf2480e07e81aeaf97c13589d7531ea77152b723319b0daaf`. The additional telemetry-default and repository-consolidation changes in `browser/` are not yet in that runtime image.
 
+The `browser/` and `browser/mcp/` dependency fixes of 2027-01-01 (MCP SDK 1.32.3, zod 4.6.7 under the MCP SDK, hono 4.13.28, qs 6.17.2, fast-uri 3.1.9, and the audit fixes for proxy-addr, cross-spawn, body-parser and ip-address) are also not yet in that image. They ship with the next image build.
+
 Before an authorized release, retain the last known-good `.s9pk` and a backup of both volumes. A rollback from `1.18.1:3` to `1.18.1:2` requires no settings deletion or profile conversion. Open sessions and tabs are volatile and close during a package restart.
 
 ## Upstream-image patch lane — verified image and package
